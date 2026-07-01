@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التوحيد | صيانة وإصلاح الأوناش والواير</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-bg: #0a0a0a;
+            --secondary-bg: #141414;
+            --surface-bg: #1f1f1f;
+            --gold: #d4af37;
+            --text-light: #f5f5f5;
+            --text-gray: #a0a0a0;
+            --border-color: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--primary-bg); color: var(--text-light); }
+
+        /* Navbar */
+        nav { position: fixed; top: 0; width: 100%; background-color: rgba(10, 10, 10, 0.95); z-index: 1000; display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; border-bottom: 1px solid var(--gold); }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--gold); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--text-light); text-decoration: none; font-weight: 600; }
+
+        /* Hero */
+        .hero { height: 100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.pexels.com/photos/176342/pexels-photo-176342.jpeg'); background-size: cover; background-position: center; display: flex; align-items: center; padding: 0 5%; }
+        .hero h1 { font-size: 3.5rem; color: var(--gold); margin-bottom: 1rem; }
+        .btn { padding: 12px 30px; background: var(--gold); color: black; font-weight: bold; border-radius: 5px; display: inline-block; margin-top: 20px; text-decoration: none; margin-left: 10px; }
+        .btn-whatsapp { background: #25D366; color: white; }
+
+        /* Sections */
+        section { padding: 80px 5%; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 2.5rem; color: var(--gold); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: var(--secondary-bg); padding: 30px; border: 1px solid var(--border-color); border-radius: 10px; text-align: center; }
+        .card i { font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+
+        /* Stats */
+        .stats { background: var(--gold); padding: 50px 5%; display: flex; justify-content: space-around; text-align: center; color: black; }
+        .stat-item { font-size: 2rem; font-weight: 800; }
+
+        /* Gallery */
+        .gallery-item { height: 300px; overflow: hidden; border: 2px solid var(--gold); border-radius: 8px; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Form */
+        form { display: flex; flex-direction: column; gap: 15px; max-width: 600px; margin: 0 auto; }
+        input, textarea { padding: 15px; background: var(--surface-bg); border: 1px solid var(--border-color); color: white; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">التوحيد للأوناش</div>
+        <div class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#contact">تواصل معنا</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div>
+            <h1>شركة التوحيد للأوناش</h1>
+            <p style="font-size: 1.5rem; margin-bottom: 20px;">خبرة هندسية في صيانة الأوناش والواير الصناعي</p>
+            <a href="tel:01000674756" class="btn">اتصل الآن: 01000674756</a>
+            <a href="https://wa.me/201000674756" class="btn btn-whatsapp">واتساب</a>
+        </div>
+    </header>
+
+    <section id="services">
+        <h2 class="section-title">خدماتنا</h2>
+        <div class="grid">
+            <div class="card"><i class="fa-solid fa-truck-pickup"></i><h3>صيانة الأوناش</h3><p>صيانة شاملة لجميع أنواع الأوناش.</p></div>
+            <div class="card"><i class="fa-solid fa-link"></i><h3>تغيير الواير</h3><p>استبدال الواير التالف بآخر أصلي.</p></div>
+            <div class="card"><i class="fa-solid fa-screwdriver-wrench"></i><h3>إصلاح ميكانيكي</h3><p>حلول هندسية دقيقة للأعطال.</p></div>
+        </div>
+    </section>
+
+    <div class="stats">
+        <div class="stat-item">10+<br>سنوات خبرة</div>
+        <div class="stat-item">1000+<br>عملية صيانة</div>
+        <div class="stat-item">100%<br>جودة</div>
+    </div>
+
+    <section id="gallery">
+        <h2 class="section-title">معرض المعدات</h2>
+        <div class="grid">
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/176342/pexels-photo-176342.jpeg" alt="ونش"></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/224924/pexels-photo-224924.jpeg" alt="موقع صناعي"></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/262780/pexels-photo-262780.jpeg" alt="خطاف"></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/1238864/pexels-photo-1238864.jpeg" alt="واير"></div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: var(--secondary-bg);">
+        <h2 class="section-title">تواصل معنا</h2>
+        <form>
+            <input type="text" placeholder="الاسم الكريم">
+            <input type="tel" placeholder="رقم الهاتف">
+            <textarea placeholder="رسالتك"></textarea>
+            <button type="button" class="btn" style="width: 100%;">إرسال الرسالة</button>
+        </form>
+    </section>
+
+</body>
+</html>
